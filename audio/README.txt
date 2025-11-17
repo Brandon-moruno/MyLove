@@ -1,0 +1,1 @@
+Coloque aqui o arquivo lucky.mp3 para tocar a música localmente.
